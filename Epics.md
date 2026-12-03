@@ -15,10 +15,17 @@ The following PDFs contain the Epics used to develop this project.
 [5.0 Build Tiles —— DONE.pdf](https://github.com/user-attachments/files/35833085/5.0.Build.Tiles.DONE.pdf)
 
 6.0 Event: Deal Tiles
+
 7.0 Event: Select Tile
+
 8.0 Event: Move Tiles
+
 9.0 Event: Lock Tiles
+
 10.0 Event: Slide Tiles
+
 11.0 Event: Undo
+
 12.0 Event: Hint
+
 13.0 Event: Shuffle Tiles
