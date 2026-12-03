@@ -14,7 +14,7 @@ The following PDFs contain the Epics used to develop this project.
 
 [5.0 Build Tiles —— DONE.pdf](https://github.com/user-attachments/files/35833085/5.0.Build.Tiles.DONE.pdf)
 
-6.0 Event: Deal Tiles
+[6.0 Event Deal Tiles.pdf](https://github.com/user-attachments/files/35833384/6.0.Event.Deal.Tiles.pdf)
 
 7.0 Event: Select Tile
 
