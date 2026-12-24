@@ -18,7 +18,7 @@ The following PDFs contain the Epics used to develop this project.
 
 [7.0 Event Selected —— DONE.pdf](https://github.com/user-attachments/files/36063846/7.0.Event.Selected.DONE.pdf)
 
-8.0 Event: Move Tiles
+[8.0 Event Move.pdf](https://github.com/user-attachments/files/36822861/8.0.Event.Move.pdf)
 
 9.0 Event: Lock Tiles
 
